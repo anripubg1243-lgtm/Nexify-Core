@@ -1,0 +1,11 @@
+{
+  "name": "nexify-core",
+  "version": "0.1.0",
+  "description": "Turn coordination for half-duplex voice assistants",
+  "type": "module",
+  "exports": "./index.js",
+  "files": ["index.js", "examples"],
+  "license": "MIT",
+  "engines": {"node": ">=22"},
+  "scripts": {"test": "node --test", "demo": "node examples/dialog.js"}
+}
